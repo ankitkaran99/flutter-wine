@@ -8,12 +8,7 @@ export WINEPATH="C:\\tools\\nuget;C:\\tools\\flutter\\bin\\mingit\\cmd;C:\\tools
 # Clean Linux-created symlinks that Wine's Directory.deleteSync cannot remove
 rm -rf linux/flutter/ephemeral windows/flutter/ephemeral
 
-ARGS=""
-for arg in "$@"; do
-  ARGS+=" \"$arg\""
-done
-
-wine cmd /c "C:\\tools\\flutter\\bin\\flutter.bat$ARGS"
+wine cmd /c "C:\\tools\\flutter\\bin\\flutter.bat" "$@"
 
 # If building Windows, sync CMake INSTALL output into build/windows/x64/runner/<Config>/
 if [ "${1:-}" = "build" ] && [ "${2:-}" = "windows" ] && [ -f "build/windows/x64/CMakeCache.txt" ]; then
