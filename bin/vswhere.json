@@ -1,0 +1,28 @@
+[
+  {
+    "instanceId": "msvc-wine-vs2026",
+    "installDate": "2026-12-23T23:55:00Z",
+    "installationName": "VisualStudio/18.13.2+26607.2",
+    "installationPath": "Z:\\home\\newgen\\opt\\msvc",
+    "installationVersion": "18.13.2.0",
+    "productId": "Microsoft.VisualStudio.Product.Community",
+    "productPath": "Z:\\home\\newgen\\opt\\msvc\\Common7\\IDE\\devenv.exe",
+    "state": 4294967295,
+    "isComplete": true,
+    "isLaunchable": true,
+    "isPrerelease": false,
+    "isRebootRequired": false,
+    "displayName": "Visual Studio Community 2026",
+    "description": "msvc-wine Visual Studio Build Tools",
+    "channelId": "VisualStudio.18.Release",
+    "catalog": {
+      "productDisplayVersion": "18.13.2"
+    },
+    "properties": {
+      "campaignId": "",
+      "channelManifestId": "VisualStudio.18.Release/18.13.2+26607.2",
+      "nickname": "",
+      "setupEngineFilePath": "C:\\Program Files (x86)\\Microsoft Visual Studio\\Installer\\setup.exe"
+    }
+  }
+]
