@@ -1,6 +1,6 @@
 # flutter-wine
 
-Run `flutter build windows --release` natively on Linux using **Wine** + **msvc-wine**.
+Run `flutter build windows --release` natively on Linux using **Wine** + **[msvc-wine](https://github.com/mstorsjo/msvc-wine)**.
 
 `flutter-wine` automates every compatibility shim needed so the official Windows Flutter SDK, `cmake.exe`, `MSBuild.exe`, `cppwinrt.exe`, and `nuget.exe` work seamlessly under Wine without a Windows VM.
 
@@ -11,7 +11,7 @@ Run `flutter build windows --release` natively on Linux using **Wine** + **msvc-
 ### Linux Host Tools
 - **Wine** (`wine`, 64-bit prefix)
 - **Go** (`go`, 1.20+ — used to compile `vswhere.exe` and `nuget.exe`)
-- **msvc-wine** installed at `~/opt/msvc` (or set `MSVC_DIR`) with `VC/` and `Windows Kits/10/`
+- **[msvc-wine](https://github.com/mstorsjo/msvc-wine)** installed at `~/opt/msvc` (or set `MSVC_DIR`) with `VC/` and `Windows Kits/10/`
 - **curl**, **unzip**, **python3**
 - *(Optional)* Linux `flutter` in `PATH` (used to auto-detect matching `FLUTTER_VERSION`)
 
@@ -32,7 +32,7 @@ Run `flutter build windows --release` natively on Linux using **Wine** + **msvc-
 
 ## How to Setup
 
-1. Ensure `msvc-wine` is installed at `~/opt/msvc` (or export `MSVC_DIR=/path/to/msvc`).
+1. Ensure [msvc-wine](https://github.com/mstorsjo/msvc-wine) is installed at `~/opt/msvc` (or export `MSVC_DIR=/path/to/msvc`).
 2. Run `setup.sh`:
 
 ```bash
